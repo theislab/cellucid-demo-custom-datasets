@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "default": "synthetic-cell-types-2d",
+  "datasets": [
+    {
+      "id": "synthetic-cell-types-2d",
+      "path": "synthetic-cell-types-2d.zarr/",
+      "cells": 72,
+      "dimensions": [
+        2
+      ]
+    },
+    {
+      "id": "synthetic-development-3d",
+      "path": "synthetic-development-3d.zarr/",
+      "cells": 96,
+      "dimensions": [
+        3
+      ]
+    },
+    {
+      "id": "synthetic-trajectory-1d",
+      "path": "synthetic-trajectory-1d.zarr/",
+      "cells": 48,
+      "dimensions": [
+        1
+      ]
+    },
+    {
+      "id": "synthetic-citeseq",
+      "path": "synthetic-citeseq.zarr/",
+      "cells": 60,
+      "dimensions": [
+        2
+      ]
+    },
+    {
+      "id": "synthetic-citeseq-seurat",
+      "path": "synthetic-citeseq-seurat.rds",
+      "cells": 60,
+      "dimensions": [
+        2
+      ]
+    }
+  ]
+}
